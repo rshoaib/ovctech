@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Privacy Policy — Sound Meter</title>
+  <style>
+    :root { --accent: #C2410C; --ink: #1C1410; --muted: #6B5E55; --line: #EADFD4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.65; background: #FBF7F2; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; color: var(--accent); }
+    .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 28px; }
+    h2 { font-size: 1.15rem; margin: 32px 0 10px; color: var(--accent); border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    code { background: #FFEDD5; padding: 2px 6px; border-radius: 6px; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Sound Meter — Privacy Policy</h1>
+    <p class="updated">Last updated: November 25, 2026 · describes Sound Meter 1.0.0, the version on Google Play</p>
+
+    <h2>The short version</h2>
+    <p>Sound Meter collects nothing. It uses the microphone only to measure how loud it is and show
+      that number on screen. Nothing you hear is recorded for keeping, listened to, saved or shared. The
+      app has no internet permission, so it cannot send anything anywhere. There is no account, no
+      server, no analytics, no advertising and no crash reporting.</p>
+
+    <h2>The microphone</h2>
+    <ul>
+      <li>The app asks for the Android microphone permission. If you refuse, it cannot measure, and
+        nothing else changes.</li>
+      <li>The microphone is on only while the Sound Meter screen is open and measuring. It stops when
+        you tap Pause or leave the app; the app never listens in the background.</li>
+      <li>To read the level, Android's recorder writes a low-quality scratch audio file into the app's
+        private cache. The app deletes that file when you pause or leave, and replaces it every five
+        minutes while you measure. It is never played back, uploaded or kept.</li>
+      <li>The level readings (decibel figures, the minimum, average, maximum and the one-minute graph)
+        exist only in memory while the app is open and are not saved.</li>
+    </ul>
+
+    <h2>What the app stores</h2>
+    <ul>
+      <li>Only your calibration offset: one small number (in decibels) saved in the app's private
+        storage on your phone. Reset offset in the app, or uninstalling it, deletes it.</li>
+      <li>The app turns off Android cloud backup, so the offset stays on this phone.</li>
+    </ul>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not connect to the internet. The release build declares no <code>INTERNET</code>
+        permission, so the operating system will not let it make a network request.</li>
+      <li>It requests no runtime permission other than the microphone: no camera, contacts, location,
+        files or notifications.</li>
+      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK that
+        collects data.</li>
+      <li>It does not ask for your name, email or any account.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is a general-audience measuring tool aimed at ages 13 and up. It is not designed for
+      children and collects no data from anyone.</p>
+
+    <h2>Accuracy</h2>
+    <p>A phone microphone is not a certified sound level meter. Readings are approximate and differ
+      between phones. Do not rely on them for legal, workplace-safety or medical purposes.</p>
+
+    <h2>Changes</h2>
+    <p>If a future version ever collects data (for example, if advertising is added), this page will be
+      updated before that version is released, and the Google Play data-safety section will say so.</p>
+
+    <h2>Contact</h2>
+    <p>OVC Tech · <a href="mailto:segmentbi@gmail.com">segmentbi@gmail.com</a></p>
+
+    <footer>Sound Meter is published by OVC Tech. Package name <code>tech.ovc.soundmeter</code>.</footer>
+  </div>
+</body>
+</html>
