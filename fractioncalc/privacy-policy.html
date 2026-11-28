@@ -25,36 +25,56 @@
     <p class="updated">Last updated: November 28, 2026 · describes Fraction Calculator: Steps 1.0.0, the version on Google Play</p>
 
     <h2>The short version</h2>
-    <p>Fraction Calculator collects nothing and stores nothing. The app has no internet permission, so it
-      cannot send anything anywhere. There is no account, no server, no analytics, no advertising and no
-      crash reporting. The numbers you type are used for the calculation on your phone and are gone when you
-      close the app.</p>
+    <p>Fraction Calculator has no account, no analytics, no advertising and no crash reporting. The numbers
+      you type are worked out on your phone. The only thing the app ever sends anywhere is the check for the
+      optional one-time <strong>Pro</strong> purchase, which goes through Google Play and RevenueCat as
+      described below.</p>
 
-    <h2>What the app stores</h2>
+    <h2>What the app stores, on your phone only</h2>
     <ul>
-      <li>Nothing. The app keeps no history, no settings and no account. It writes nothing to the device
-        beyond what Android itself keeps for every installed app.</li>
-      <li>Android cloud backup is turned off for the app, so the system does not copy anything from it to
-        your Google account.</li>
+      <li>Your calculation history (the last 100 calculations, conversions and comparisons) and your Practice
+        scores. These are kept in the app's private storage on the device and never uploaded. "Clear history"
+        in the History screen deletes the history; uninstalling the app deletes everything.</li>
+      <li>Whether Pro is unlocked, so the app can show your Pro features when you are offline.</li>
+      <li>Android cloud backup is turned off for the app, so the system does not copy this data to your Google
+        account.</li>
+    </ul>
+
+    <h2>Optional Pro unlock and payments</h2>
+    <p>Fraction Calculator is free, with no ads and no limits on calculating. Version 1.0.0 offers an optional
+      one-time purchase, <strong>Pro</strong> (no subscription), which adds Practice, History and sharing the
+      working.</p>
+    <ul>
+      <li>Payment is handled entirely by <strong>Google Play</strong>. We never see your card or bank details.</li>
+      <li>To check whether Pro was bought, the app uses <strong>RevenueCat</strong>, a purchase-validation
+        service. RevenueCat receives the Google Play purchase receipt (purchase history for this app) and a
+        random app user ID that RevenueCat creates for this install. It is not your name, email or Google
+        account, and it is not used for advertising. See
+        <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+      <li>This is the app's only network use: it happens when the app starts, and when you buy or restore
+        Pro. Your calculations, history and scores never leave your device.</li>
+      <li>Purchase records are kept by Google Play and RevenueCat for as long as needed to honour your purchase
+        (for example, to restore it on a new phone) and to meet legal and tax obligations. To ask for the
+        RevenueCat record to be deleted, email us (see Contact) from the device; we will need the random app
+        user ID shown by RevenueCat's tools, never your Google account.</li>
     </ul>
 
     <h2>What the app does not do</h2>
     <ul>
-      <li>It does not connect to the internet. The release build declares no <code>INTERNET</code>
-        permission, so the operating system will not let it make a network request.</li>
-      <li>It does not request any other permission: no contacts, camera, microphone, location, files or
-        notifications.</li>
-      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK that
-        collects data.</li>
+      <li>It does not request any permission beyond network access (used only for the purchase check): no
+        contacts, camera, microphone, location, files or notifications.</li>
+      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK other than
+        RevenueCat's purchase SDK and Google Play Billing.</li>
       <li>It does not ask for your name, email or any account.</li>
     </ul>
 
     <h2>Children</h2>
     <p>The app is a general-audience maths tool aimed at students aged 13 and up, parents and adults. It is
-      not designed for children and collects no data from anyone.</p>
+      not designed for children. The only data it handles, the anonymous purchase check, is the same for every
+      user.</p>
 
     <h2>Changes</h2>
-    <p>If a future version ever collects data (for example, if advertising is added), this page will be
+    <p>If a future version ever collects anything more (for example, if advertising is added), this page will be
       updated before that version is released, and the Google Play data-safety section will say so.</p>
 
     <h2>Contact</h2>
