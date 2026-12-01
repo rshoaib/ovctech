@@ -38,7 +38,7 @@
   <div class="wrap">
     <header>
       <h1>💊 Supplement Buddy — Privacy Policy</h1>
-      <p class="updated">Last updated: November 30, 2026</p>
+      <p class="updated">Last updated: December 1, 2026</p>
     </header>
 
     <section>
@@ -156,6 +156,31 @@
     </section>
 
     <section>
+      <h2>Label Scanning (Camera)</h2>
+      <p>
+        From version 1.3.0 you can point the camera at a supplement's "Supplement Facts" panel, or
+        pick a photo of it, and the app reads the printed product name, amount per serving, serving
+        size, servings per container and directions into the add-supplement form for you to check.
+      </p>
+      <ul>
+        <li><span class="term">Entirely on your device.</span> The text is recognised by Google ML
+          Kit's on-device text recognition, which is bundled inside the app. The photo is never
+          uploaded, no AI or cloud service is involved, and the app has no scanning server.</li>
+        <li><span class="term">No photo is kept.</span> The capture (and any copy of a picked photo)
+          is held in the app's private cache only while the text is read and deleted immediately
+          afterwards. The app never writes to your photo library.</li>
+        <li><span class="term">Camera access is optional.</span> You can pick an existing photo
+          instead, or type a supplement in by hand; the tracker does not need the camera.</li>
+        <li><span class="term">Transcription only.</span> The scanner copies what is printed on the
+          label. It does not suggest doses, compare amounts to any daily value or say whether a
+          product is suitable for you, and every scanned value is shown for you to check against the
+          pack before it is saved.</li>
+        <li>Free users get three scans per calendar month, counted on the device; Pro has no limit.
+          Nothing about a scan is sent anywhere.</li>
+      </ul>
+    </section>
+
+    <section>
       <h2>Export</h2>
       <p>Pro includes an export of your intake history as a CSV spreadsheet file. The file is written
         to the app's private cache on your device and handed to the Android share sheet; where it
@@ -174,6 +199,8 @@
         <li>❌ We do NOT operate any server of our own (ads are served by Google; purchases are
           processed by Google Play and verified by RevenueCat, both acting as our service providers)</li>
         <li>❌ We do NOT see your payment card or bank details</li>
+        <li>❌ We do NOT upload, store or see the photos you scan — label text is read on your device
+          and the image is deleted</li>
       </ul>
       <p class="note">Earlier versions of Supplement Buddy carried no ads at all and stripped the
         advertising-ID permissions at build time. Version 1.1.0 changed that, and this policy was
@@ -205,6 +232,9 @@
           be re-established after a device restart. It performs no background network activity.</li>
         <li><span class="term">Vibrate</span> — Used only for haptic feedback in the app and for
           reminder alerts on your device.</li>
+        <li><span class="term">Camera</span> — Optional, from version 1.3.0. Used only while you scan
+          a supplement label; the image is read on your device and deleted straight after. The
+          camera is declared as optional hardware, and you can pick a photo instead.</li>
       </ul>
       <ul>
         <li><span class="term">Internet</span> — Used to request the ads described above and, from
