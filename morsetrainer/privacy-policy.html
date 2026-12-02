@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Privacy Policy — Morse Code: Koch Trainer</title>
+  <style>
+    :root { --accent: #1E40AF; --ink: #0F172A; --muted: #55607A; --line: #DFE4EF; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.65; background: #F3F5FA; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; color: var(--accent); }
+    .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 28px; }
+    h2 { font-size: 1.15rem; margin: 32px 0 10px; color: var(--accent); border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    code { background: #E0E7FF; padding: 2px 6px; border-radius: 6px; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Morse Code: Koch Trainer — Privacy Policy</h1>
+    <p class="updated">Last updated: December 2, 2026 · describes Morse Code: Koch Trainer 1.0.0, the version on Google Play</p>
+
+    <h2>The short version</h2>
+    <p>Morse Code: Koch Trainer collects nothing. The app has no internet permission, so it cannot send anything
+      anywhere. There is no account, no server, no analytics, no advertising and no crash reporting.
+      Your settings and progress stay on your phone, in storage only this app can read.</p>
+
+    <h2>What the app stores, on your phone only</h2>
+    <ul>
+      <li>Your settings: character speed, effective (Farnsworth) speed, tone pitch and groups per lesson.</li>
+      <li>Your Koch level, a log of recent lessons (date, level and score) and, per character, how often you heard
+        it and how often you got it right, used to show what to work on and to choose ear-drill questions.</li>
+      <li>Your ear-drill totals and best streak.</li>
+    </ul>
+    <p>All of it lives in one file in the app's private storage on your device. The Morse sounds are generated on
+      the phone and written briefly to the app's private cache to be played, then deleted. Text you type into the
+      translator or a lesson is not saved. Reset progress in Settings clears the level and scores; uninstalling the
+      app removes everything. The app turns off Android cloud backup, so your data is not copied to a Google account.</p>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not connect to the internet. The release build declares no <code>INTERNET</code>
+        permission, so the operating system will not let it make a network request.</li>
+      <li>It plays sound but never records: it does not use the microphone. It declares two normal Android
+        permissions that need no approval and give no access to your data: <code>VIBRATE</code>, for the buzz when
+        you answer an ear-drill question, and <code>WAKE_LOCK</code>, which the audio player library (AndroidX
+        Media3) declares so playback is not cut off. It requests no contacts, camera, microphone, location, files or
+        notifications.</li>
+      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK that
+        collects data.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Morse Code: Koch Trainer is a general-audience learning app and is not directed at children under 13. It
+      collects no personal information from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If a future version changes what the app stores or shares, this page will be updated first and the
+      version it describes will change in the line under the title.</p>
+
+    <h2>Contact</h2>
+    <p>OVC Tech · <a href="mailto:segmentbi@gmail.com">segmentbi@gmail.com</a></p>
+
+    <footer>Morse Code: Koch Trainer is published by OVC Tech. This policy applies to the Android app distributed on Google Play.</footer>
+  </div>
+</body>
+</html>
