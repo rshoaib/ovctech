@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Privacy Policy — BookHeat: Big Walls Only</title>
+  <style>
+    :root { --accent: #0369A1; --ink: #0B1020; --muted: #4B5674; --line: #D9E2F2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.65; background: #F3F6FD; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; color: var(--accent); }
+    .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 28px; }
+    h2 { font-size: 1.15rem; margin: 32px 0 10px; color: var(--accent); border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    code { background: #E0F2FE; padding: 2px 6px; border-radius: 6px; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>BookHeat — Privacy Policy</h1>
+    <p class="updated">Last updated: December 4, 2026 · describes BookHeat: Big Walls Only 1.0.0, the version on Google Play</p>
+
+    <h2>The short version</h2>
+    <p>BookHeat has no account, no API key, no analytics, no advertising and no crash reporting. It reads
+      <strong>public</strong> market data from Binance (the futures order book and executed trades for the coin you
+      pick) and shows it on your phone. Nothing about you is sent to Binance or to us. The only other network use is
+      the check for the optional one-time <strong>Pro</strong> purchase, through Google Play and RevenueCat.</p>
+
+    <h2>Market data from Binance</h2>
+    <ul>
+      <li>While the app is open it connects to Binance's public websocket and REST endpoints
+        (<code>fstream.binance.com</code>, <code>fapi.binance.com</code>) for the order book and trades of one
+        coin at a time, and for the list of coins and their 24-hour prices. These requests carry no account, no
+        key and no identifier from you; Binance sees your IP address, as any website would. See
+        <a href="https://www.binance.com/en/privacy">Binance's Privacy Notice</a>.</li>
+      <li>Nothing is sent to Binance about you, and the app cannot trade, place or change orders. It is view-only by
+        construction. BookHeat is not affiliated with Binance.</li>
+      <li>The connection is closed whenever the app leaves the foreground.</li>
+    </ul>
+
+    <h2>What the app stores, on your phone only</h2>
+    <ul>
+      <li>Your settings (the coin, the wall filters, the alert rules) and the wall-break log (time, price and size of
+        walls that were eaten while the app was open, and the price 15 minutes and 1 hour later). These are kept in
+        the app's private storage and never uploaded. Uninstalling the app deletes them.</li>
+      <li>The walls-over-time recording lives in memory only and is gone when the app closes.</li>
+      <li>Whether Pro is unlocked, so the app can show your Pro features when you are offline.</li>
+      <li>Android cloud backup is turned off for the app, so the system does not copy this data to your Google
+        account.</li>
+    </ul>
+
+    <h2>Optional Pro unlock and payments</h2>
+    <p>BookHeat is free for BTC and ETH with every feature and no ads. Version 1.0.0 offers an optional one-time
+      purchase, <strong>Pro</strong> (no subscription), which adds every other coin and in-app alerts.</p>
+    <ul>
+      <li>Payment is handled entirely by <strong>Google Play</strong>. We never see your card or bank details.</li>
+      <li>To check whether Pro was bought, the app uses <strong>RevenueCat</strong>, a purchase-validation
+        service. RevenueCat receives the Google Play purchase receipt (purchase history for this app) and a
+        random app user ID that RevenueCat creates for this install. It is not your name, email or Google
+        account, and it is not used for advertising. See
+        <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+      <li>Purchase records are kept by Google Play and RevenueCat for as long as needed to honour your purchase
+        (for example, to restore it on a new phone) and to meet legal and tax obligations. To ask for the
+        RevenueCat record to be deleted, email us (see Contact) from the device; we will need the random app
+        user ID shown by RevenueCat's tools, never your Google account.</li>
+    </ul>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not request any permission beyond network access and vibration for alerts: no contacts, camera,
+        microphone, location, files or notifications.</li>
+      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK other than
+        RevenueCat's purchase SDK and Google Play Billing.</li>
+      <li>It does not ask for your name, email or any account, and it never connects to an exchange account.</li>
+      <li>It does not give trading signals or financial advice. Walls are resting orders that can be pulled at any
+        time; the break log is observational and untested.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is a market-data viewer for adults. It is not designed for children. The only data it handles off
+      the device, the anonymous purchase check, is the same for every user.</p>
+
+    <h2>Changes</h2>
+    <p>If a future version ever collects anything more (for example, if advertising is added), this page will be
+      updated before that version is released, and the Google Play data-safety section will say so.</p>
+
+    <h2>Contact</h2>
+    <p>OVC Tech · <a href="mailto:segmentbi@gmail.com">segmentbi@gmail.com</a></p>
+
+    <footer>BookHeat: Big Walls Only is published by OVC Tech. Package name <code>tech.ovc.bookheat</code>. Not
+      affiliated with Binance.</footer>
+  </div>
+</body>
+</html>
