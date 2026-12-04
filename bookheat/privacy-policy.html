@@ -22,54 +22,79 @@
 <body>
   <div class="wrap">
     <h1>BookHeat — Privacy Policy</h1>
-    <p class="updated">Last updated: December 4, 2026 · describes BookHeat: Big Walls Only 1.0.0 (versionCode 2 and later)</p>
+    <p class="updated">Last updated: December 5, 2026 · describes BookHeat: Big Walls Only 1.0.0 (versionCode 3 and later)</p>
 
     <h2>The short version</h2>
     <p>BookHeat has no account, no API key, no analytics, no advertising and no crash reporting. It reads
-      <strong>public</strong> market data from Binance (the futures order book and executed trades for the coin you
-      pick) and shows it on your phone. Nothing about you is sent to Binance or to us. The app makes no other network
-      connections: no purchases, no accounts, no third-party services.</p>
+      public market data from Binance and, for your favourite coins, uses BookHeat's own small server (Google
+      Firebase) that watches the order book once a minute and can send you a push alert. To do that the server
+      keeps an anonymous sign-in ID, this phone's push token, your favourite coins and your alert settings.
+      Nothing else about you is collected, and nothing is shared or sold.</p>
 
     <h2>Market data from Binance</h2>
     <ul>
       <li>While the app is open it connects to Binance's public websocket and REST endpoints
-        (<code>fstream.binance.com</code>, <code>fapi.binance.com</code>) for the order book and trades of one
-        coin at a time, and for the list of coins and their 24-hour prices. These requests carry no account, no
-        key and no identifier from you; Binance sees your IP address, as any website would. See
+        (<code>fstream.binance.com</code>, <code>fapi.binance.com</code>) for the order book and trades of the coin on
+        screen, and for the list of coins and their 24-hour prices. These requests carry no account, no key and no
+        identifier from you; Binance sees your IP address, as any website would. See
         <a href="https://www.binance.com/en/privacy">Binance's Privacy Notice</a>.</li>
-      <li>Nothing is sent to Binance about you, and the app cannot trade, place or change orders. It is view-only by
-        construction. BookHeat is not affiliated with Binance.</li>
-      <li>The connection is closed whenever the app leaves the foreground.</li>
+      <li>The app cannot trade, place or change orders. It is view-only by construction. BookHeat is not affiliated
+        with Binance.</li>
     </ul>
 
-    <h2>What the app stores, on your phone only</h2>
+    <h2>The background watcher (BookHeat's server)</h2>
     <ul>
-      <li>Your settings (the coin, the wall filters, the alert rules) and the wall-break log (time, price and size of
-        walls that were eaten while the app was open, and the price 15 minutes and 1 hour later). These are kept in
-        the app's private storage and never uploaded. Uninstalling the app deletes them.</li>
-      <li>The walls-over-time recording lives in memory only and is gone when the app closes.</li>
-      <li>Android cloud backup is turned off for the app, so the system does not copy this data to your Google
-        account.</li>
+      <li>BookHeat's server runs on Google Cloud / Firebase (Europe, region europe-west1). Once a minute it reads the
+        same public Binance market data for your favourite coins (up to 8) and stores the big walls it sees: price,
+        size, when each was first and last seen, and whether it was pulled, eaten or held. Wall snapshots are kept for
+        25 hours and then deleted automatically; the wall-break log keeps the last 300 breaks per coin. This is market
+        data, not data about you.</li>
+      <li>To let you change those settings and receive alerts, the app signs in <strong>anonymously</strong> (a random
+        ID created by Firebase Authentication, not linked to your name, email or Google account) and sends the server:
+        your favourite coins, your alert settings (which events, minimum size, quiet hours and your time-zone offset,
+        coins on or off) and this phone's Firebase Cloud Messaging push token. The token is used only to deliver
+        BookHeat's own wall alerts; tokens that stop working are removed automatically.</li>
+      <li>The server keeps a short log of the last 40 background alerts (coin, wall, time, and whether it was pushed).
+        </li>
+      <li>Google processes these as our service provider (Firebase Authentication, Cloud Functions, Firestore,
+        Cloud Messaging). See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.
+        Nothing is shared with anyone else, used for advertising or sold.</li>
+      <li>Everything is sent over encrypted connections (HTTPS / TLS).</li>
     </ul>
+
+    <h2>What the app stores on your phone</h2>
+    <ul>
+      <li>Your settings (the coin, the wall filters, the alert rules), a copy of your favourites and alert settings,
+        and the app's own wall-break log. They stay in the app's private storage; uninstalling the app deletes them.</li>
+      <li>The live walls-over-time recording lives in memory only and is gone when the app closes.</li>
+      <li>Android cloud backup is turned off for the app.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li>Network access, vibration for in-app alerts, and notifications (Android 13+ asks you first) for the
+        background wall alerts. No contacts, camera, microphone, location or files.</li>
+    </ul>
+
+    <h2>Deleting your data</h2>
+    <p>Turn background alerts off or uninstall the app: the push token stops working and is removed by the server the
+      next time an alert is attempted. To have your favourites, settings and push token deleted at once, write to the
+      address below.</p>
 
     <h2>What the app does not do</h2>
     <ul>
-      <li>It does not request any permission beyond network access and vibration for alerts: no contacts, camera,
-        microphone, location, files or notifications.</li>
-      <li>It does not show ads, use analytics or crash reporting, or include any third-party SDK. There are
-        no in-app purchases.</li>
-      <li>It does not ask for your name, email or any account, and it never connects to an exchange account.</li>
-      <li>It does not give trading signals or financial advice. Walls are resting orders that can be pulled at any
-        time; the break log is observational and untested.</li>
+      <li>No ads, no analytics, no crash reporting, no in-app purchases.</li>
+      <li>No name, email or exchange account is ever asked for.</li>
+      <li>No trading signals or financial advice. Walls are resting orders that can be pulled at any time; the break
+        log is observational and untested.</li>
     </ul>
 
     <h2>Children</h2>
-    <p>The app is a market-data viewer for adults. It is not designed for children. It sends no personal data off
-      the device.</p>
+    <p>The app is a market-data viewer for adults. It is not designed for children.</p>
 
     <h2>Changes</h2>
-    <p>If a future version ever collects anything more (for example, if advertising is added), this page will be
-      updated before that version is released, and the Google Play data-safety section will say so.</p>
+    <p>If a future version collects anything more, this page will be updated before that version is released, and the
+      Google Play data-safety section will say so.</p>
 
     <h2>Contact</h2>
     <p>OVC Tech · <a href="mailto:segmentbi@gmail.com">segmentbi@gmail.com</a></p>
