@@ -1,5 +1,5 @@
 {
-  "$comment": "SpeakUp (2.5.2 / vc24+; 2.5.7 / vc33+ allows 3 a day, 10 min apart) ad config, read once per cold start and cached. Every field optional. STRICTER-ONLY: false switches win, country lists are ADDED to the built-in ones (interstitial: PK, KE), caps never go below the built-in values (2.5.7+: 10 min apart, 3 a day; older builds 15 min, 2 a day; 1 a session, 3 min warm-up, 24 h new-install, 5 s after a tap). adsEnabled=false turns banner + interstitial off everywhere. Country = device locale region OR time zone. Source: services/adRemoteConfig.ts.",
+  "$comment": "SpeakUp (2.5.2 / vc24+; 2.5.7 / vc33+ allows 3 a day, 10 min apart; 2.5.8 / vc34+ allows a 1 min warm-up) ad config, read once per cold start and cached. Every field optional. STRICTER-ONLY: false switches win, country lists are ADDED to the built-in ones (interstitial: PK, KE), caps never go below the built-in values (2.5.7+: 10 min apart, 3 a day; older builds 15 min, 2 a day; 1 a session, 1 min warm-up from 2.5.8 (3 min before), 24 h new-install, 5 s after a tap). adsEnabled=false turns banner + interstitial off everywhere. Country = device locale region OR time zone. Source: services/adRemoteConfig.ts.",
   "adsEnabled": true,
   "interstitial": {
     "enabled": true,
@@ -7,7 +7,7 @@
     "minIntervalMin": 10,
     "maxPerDay": 3,
     "maxPerSession": 1,
-    "warmupMin": 3,
+    "warmupMin": 1,
     "newInstallHours": 24,
     "tapQuietSec": 5
   },
